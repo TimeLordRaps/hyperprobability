@@ -22,6 +22,14 @@ EXPECTED = {
         "ordinal probability           1/(ω + 3)",
         "first reached at stage ω^2    1",
     ],
+    "wave_probe.py": [
+        "clock (pure 2-cycle, no limits): states=['tick', 'tock'] event=tock",
+        "  level 0: attractor ['tick', 'tock'] period=2 kind=periodic_cycle strange_loop=False",
+        "  H(event) = 1",
+        "  H(event) = ω^2",
+        "  H(event) = ω + 2",
+        "  H(event) = ∞",
+    ],
 }
 
 
