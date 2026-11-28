@@ -1,5 +1,17 @@
 # hyperprobability
 
+## First five minutes
+
+Read the [concepts](#concepts) and [specification](#specification) before the
+[examples](#examples). The implementation models finite-state simulations
+with transfinite evaluation stages from
+[Ordinatics](https://github.com/TimeLordRaps/ordinatics); an ordinal count here
+does not measure a physical event's empirical likelihood. The conceptual
+neighbors named in the [family section](#family) do not share this model's
+probability measure by citation alone.
+
+For the complete series, use the [foundations reader's map](https://github.com/TimeLordRaps/hyperethics/blob/main/docs/foundations_guide.md). It is a navigation guide, not a shared proof or endorsement.
+
 Ordinary probability says how likely an event is inside a universe.
 **Hyperprobability** counts how many evaluations of a simulation of that universe
 are guaranteed to produce the event. The count is a transfinite ordinal.
@@ -16,12 +28,15 @@ number, and the stages are the ordinals below ω^ω from
 
 ## Install
 
+As checked on 2026-09-27, the public default `main` branch contains only
+`LICENSE`. Install the implementation from its public feature branch:
+
 ```bash
-pip install git+https://github.com/TimeLordRaps/hyperprobability
+python -m pip install "hyperprobability @ git+https://github.com/TimeLordRaps/hyperprobability.git@feat/hyperprobability-0.1"
 ```
 
-Python 3.10 or later. The only dependency is ordinatics 0.3, which pip installs from
-PyPI.
+Python 3.10 or later. The declared dependency is `ordinatics>=0.3,<0.4`;
+version 0.3.0 is published on [PyPI](https://pypi.org/project/ordinatics/).
 
 ## Example
 
